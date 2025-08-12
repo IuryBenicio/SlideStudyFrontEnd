@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0377d7;
+  --dark: #022f5a;
+  --light: #6fd1ff;
+}
+
+main {
+  width: 100dvw;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}

@@ -1,0 +1,59 @@
+@keyframes fundo-animado {
+  0% {
+    background-position-x: 0%;
+  }
+  100% {
+    background-position-x: 100%;
+  }
+}
+
+@font-face {
+  font-family: "PrincipalFont";
+  src: url("../../assets/fonts/nexa/Nexa-Heavy.ttf") format("truetype");
+}
+
+section {
+  width: 100%;
+  height: calc(100dvh - 100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+
+  /* FundoAnimado */
+  background-image: linear-gradient(
+    to left,
+    (var(--light)),
+    (var(--principal)),
+    (var(--dark))
+  );
+  animation: fundo-animado 5s infinite alternate;
+
+  .title {
+    h2 {
+      font-family: "PrincipalFont";
+      font-size: 90px;
+      color: #0377d7;
+    }
+  }
+  .input {
+    .obs {
+      color: grey;
+      font-size: 15px;
+    }
+    .input-file {
+      label {
+        input {
+          margin-top: 16px;
+        }
+      }
+      margin: 0 auto;
+      margin-top: 18px;
+      input:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
